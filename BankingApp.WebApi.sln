@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingApp.WebApi", "BankingApp.WebApi\BankingApp.WebApi.csproj", "{59C8F29D-6F1E-47D6-883B-A32DB614E358}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingApp.Models", "BankingApp\BankingApp.Models.csproj", "{7B010A07-C818-4AF0-B62A-B789622B2E32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingApp.Service", "BankingApp.Service\BankingApp.Service.csproj", "{4B0A1A77-C754-44DC-A34F-1711B29554EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59C8F29D-6F1E-47D6-883B-A32DB614E358}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59C8F29D-6F1E-47D6-883B-A32DB614E358}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59C8F29D-6F1E-47D6-883B-A32DB614E358}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59C8F29D-6F1E-47D6-883B-A32DB614E358}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B010A07-C818-4AF0-B62A-B789622B2E32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B010A07-C818-4AF0-B62A-B789622B2E32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B010A07-C818-4AF0-B62A-B789622B2E32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B010A07-C818-4AF0-B62A-B789622B2E32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B0A1A77-C754-44DC-A34F-1711B29554EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B0A1A77-C754-44DC-A34F-1711B29554EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B0A1A77-C754-44DC-A34F-1711B29554EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B0A1A77-C754-44DC-A34F-1711B29554EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66AD906E-35C3-4F84-A34F-34EA16F44FAB}
+	EndGlobalSection
+EndGlobal

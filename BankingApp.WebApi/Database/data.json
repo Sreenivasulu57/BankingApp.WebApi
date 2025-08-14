@@ -1,0 +1,48 @@
+{
+  "ListData": {
+    "ListOfAccounts": [
+      {
+        "AccountNo": 35701555890,
+        "HolderName": "Seenu",
+        "Phone": 6281791623,
+        "AadharNo": 339932915433,
+        "Balance": 0
+      },
+      {
+        "AccountNo": 35701555891,
+        "HolderName": "Sreenivasulu",
+        "Phone": 6281791623,
+        "AadharNo": 339932915433,
+        "Balance": 0
+      },
+      {
+        "AccountNo": 35701555892,
+        "HolderName": "Yashwanth",
+        "Phone": 8971791623,
+        "AadharNo": 335938715433,
+        "Balance": 9000
+      },
+      {
+        "AccountNo": 35701555893,
+        "HolderName": "Chaitanya",
+        "Phone": 8985079753,
+        "AadharNo": 323562781254,
+        "Balance": 0
+      },
+      {
+        "AccountNo": 35701555894,
+        "HolderName": "Karthik",
+        "Phone": 7893468321,
+        "AadharNo": 339635672536,
+        "Balance": 2000
+      },
+      {
+        "AccountNo": 35701555895,
+        "HolderName": "Amarnath",
+        "Phone": 9381870508,
+        "AadharNo": 224432456795,
+        "Balance": 5000
+      }
+    ]
+  }
+}
